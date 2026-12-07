@@ -1,0 +1,11 @@
+D:\TASKOS-master\TASKOS-master\bin\Debug\TASKOS.exe.config
+D:\TASKOS-master\TASKOS-master\bin\Debug\TASKOS.exe
+D:\TASKOS-master\TASKOS-master\bin\Debug\TASKOS.pdb
+D:\TASKOS-master\TASKOS-master\obj\Debug\TASKOS.csproj.AssemblyReference.cache
+D:\TASKOS-master\TASKOS-master\obj\Debug\TASKOS.MainForm.resources
+D:\TASKOS-master\TASKOS-master\obj\Debug\TASKOS.FileEditorForm.resources
+D:\TASKOS-master\TASKOS-master\obj\Debug\TASKOS.Properties.Resources.resources
+D:\TASKOS-master\TASKOS-master\obj\Debug\TASKOS.csproj.GenerateResource.cache
+D:\TASKOS-master\TASKOS-master\obj\Debug\TASKOS.csproj.CoreCompileInputs.cache
+D:\TASKOS-master\TASKOS-master\obj\Debug\TASKOS.exe
+D:\TASKOS-master\TASKOS-master\obj\Debug\TASKOS.pdb
